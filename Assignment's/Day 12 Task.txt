@@ -1,0 +1,1 @@
+Use on ,before, after event in CAPM application with multi hierarchy schema for create update delete

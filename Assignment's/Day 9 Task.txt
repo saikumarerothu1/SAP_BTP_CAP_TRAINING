@@ -1,0 +1,11 @@
+Morning Task
+create a small capm application to understand association and composition in depth by using cardinality and deploy data into SQLite with same cardinality.
+- 1: many
+- n : one
+- 1 : 1
+
+Evening Task
+1. Create a capm application named material management 
+Manufacture material as header(1:n) which is parent of raw material(child) and raw material is loosely coupled with manufacture material(header)
+
+2. Every raw material with 1:1 tightly coupled with vendor input(any random table containing 2-3 fields)

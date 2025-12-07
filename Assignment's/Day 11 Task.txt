@@ -1,0 +1,10 @@
+Replicate whole PO cycle in terms of sales distribution with having material table , sales header, sales item,  sales inquiry, vendor master , also refer with po header and item with last error handling and audit logs use association and compositions with this whole tables by aspects manage @core attribute, @common attribute to level and design into schema.cds
+
+Table : 
+Material Table
+Sales Header
+Sales Item
+Sales Inquiry 
+vendor Master
+
+
